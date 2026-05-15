@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="EduWatch AI exam monitoring illustration">
+  <defs>
+    <linearGradient id="platform" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f9fffb"/>
+      <stop offset="1" stop-color="#d7ebe4"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" x2="1">
+      <stop offset="0" stop-color="#68cf82"/>
+      <stop offset="1" stop-color="#2ba45a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#365947" flood-opacity=".22"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="500" fill="#f7faf8"/>
+  <path d="M618 74 C681 126 662 171 749 173 C832 175 897 240 853 317 C805 402 651 404 558 360 C446 307 314 432 171 381 C30 331 -6 199 88 124 C187 45 315 117 411 56 C491 5 555 22 618 74Z" fill="#eff9f3"/>
+
+  <g stroke="#76c995" stroke-width="2" fill="none" opacity=".78">
+    <path d="M394 170 C464 170 457 95 529 95 H770"/>
+    <path d="M427 213 C505 213 497 134 575 134 H828"/>
+    <path d="M520 266 C606 266 590 188 675 188 H861"/>
+    <path d="M336 136 C406 136 397 70 468 70 H645"/>
+  </g>
+  <g fill="#57c573" opacity=".65" filter="url(#glow)">
+    <circle cx="407" cy="168" r="13"/>
+    <circle cx="475" cy="126" r="10"/>
+    <circle cx="603" cy="96" r="8"/>
+    <circle cx="705" cy="186" r="12"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M92 138 H622 A20 20 0 0 1 642 158 V389 H72 V158 A20 20 0 0 1 92 138Z" fill="#d7e3df" stroke="#82a198" stroke-width="2"/>
+    <path d="M101 158 H612 V360 H101Z" fill="url(#platform)" stroke="#9eb6af" stroke-width="2"/>
+    <path d="M34 389 H683 L650 416 H67Z" fill="#d9e4e0" stroke="#86a098" stroke-width="2"/>
+    <path d="M293 400 H424" stroke="#8da39c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(121 70)">
+    <rect x="0" y="0" width="210" height="104" rx="12" fill="#f6fff9" stroke="#86d39f" stroke-width="2"/>
+    <path d="M34 52 C63 15 109 15 139 52 C109 88 63 88 34 52Z" fill="#e2f8eb" stroke="#2d9c60" stroke-width="4"/>
+    <circle cx="87" cy="52" r="27" fill="#0c695a"/>
+    <circle cx="87" cy="52" r="15" fill="#78d9ab"/>
+    <circle cx="78" cy="42" r="6" fill="#fff"/>
+    <path d="M16 28 v-18 h24 M16 76 v18 h24 M154 10 h24 v18 M154 94 h24 V76" stroke="#58bf73" stroke-width="4" fill="none"/>
+    <g stroke="#55b978" stroke-width="4" stroke-linecap="round">
+      <path d="M157 32 H198"/>
+      <path d="M157 52 H205"/>
+      <path d="M157 72 H188"/>
+    </g>
+  </g>
+
+  <g transform="translate(394 42)">
+    <rect width="188" height="116" rx="12" fill="#ffffff" stroke="#68bd83" stroke-width="2"/>
+    <text x="30" y="82" font-family="Arial, sans-serif" font-size="86" font-weight="700" fill="#52bb69">0</text>
+    <g font-family="Arial, sans-serif" font-size="12" fill="#58665f">
+      <circle cx="115" cy="34" r="5" fill="#52bb69"/><text x="127" y="38">Fox otis focus</text>
+      <circle cx="115" cy="56" r="5" fill="#f3c567"/><text x="127" y="60">20% male</text>
+      <circle cx="115" cy="78" r="5" fill="#aeb9b3"/><text x="127" y="82">20% nam</text>
+      <circle cx="115" cy="100" r="5" fill="#8ca69a"/><text x="127" y="104">90% tos</text>
+    </g>
+  </g>
+
+  <g transform="translate(304 178)">
+    <rect width="210" height="44" rx="8" fill="#eff9f3" stroke="#58bd75" stroke-width="2"/>
+    <text x="18" y="28" font-family="Arial, sans-serif" font-size="17" fill="#24332b">Phan tich thai do: Tap trung</text>
+  </g>
+
+  <g transform="translate(415 210)">
+    <rect width="270" height="168" rx="10" fill="#ffffff" stroke="#96aba4" stroke-width="2"/>
+    <rect x="14" y="14" width="54" height="140" rx="6" fill="#243c36"/>
+    <circle cx="41" cy="38" r="11" fill="#55c674"/>
+    <g fill="#5b746b">
+      <rect x="26" y="64" width="32" height="5" rx="2"/>
+      <rect x="26" y="84" width="32" height="5" rx="2"/>
+      <rect x="26" y="104" width="32" height="5" rx="2"/>
+      <rect x="26" y="124" width="32" height="5" rx="2"/>
+    </g>
+    <rect x="82" y="18" width="78" height="58" rx="6" fill="#f3faf6"/>
+    <path d="M101 48 a24 24 0 1 0 24 -24" fill="none" stroke="#56c372" stroke-width="10"/>
+    <path d="M101 48 a24 24 0 0 1 18 -23" fill="none" stroke="#f0b34e" stroke-width="10"/>
+    <rect x="174" y="18" width="78" height="58" rx="6" fill="#f3faf6"/>
+    <polyline points="184 56 199 44 213 50 228 30 244 36" fill="none" stroke="#56c372" stroke-width="4"/>
+    <rect x="82" y="92" width="78" height="58" rx="6" fill="#f3faf6"/>
+    <circle cx="121" cy="121" r="24" fill="none" stroke="#55c372" stroke-width="8"/>
+    <text x="105" y="127" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#334039">90%</text>
+    <rect x="174" y="92" width="78" height="58" rx="6" fill="#f3faf6"/>
+    <text x="190" y="122" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#334039">20%</text>
+  </g>
+
+  <g transform="translate(72 315)">
+    <rect width="238" height="74" rx="12" fill="#f6fff9" stroke="#67c785" stroke-width="2"/>
+    <path d="M24 22 h16 M24 55 h16 M16 30 v16 M48 30 v16" stroke="#4ab96c" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="39" r="9" fill="none" stroke="#4ab96c" stroke-width="3"/>
+    <text x="72" y="33" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#16221c">Danh gia thai do;</text>
+    <text x="72" y="59" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#16221c">Tap trung cao</text>
+  </g>
+
+  <g transform="translate(680 74)">
+    <rect width="184" height="48" rx="8" fill="#fff0ef" stroke="#d94c45" stroke-width="2"/>
+    <path d="M25 11 l18 30 h-36z" fill="#e84e48"/>
+    <text x="58" y="31" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#4a2724">Canh bao vi pham</text>
+  </g>
+
+  <g transform="translate(728 284)">
+    <rect width="196" height="82" rx="12" fill="#fff1ef" stroke="#d94c45" stroke-width="2"/>
+    <path d="M38 18 l24 42 h-48z" fill="#e84e48"/>
+    <text x="82" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#3a2825">Vi pham thi cu:</text>
+    <text x="82" y="65" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#3a2825">Trao doi bai</text>
+  </g>
+
+  <g transform="translate(155 224)" fill="#f2c49c" stroke="#364943" stroke-width="2">
+    <circle cx="28" cy="25" r="15"/>
+    <circle cx="98" cy="10" r="14"/>
+    <circle cx="176" cy="30" r="15"/>
+    <circle cx="594" cy="0" r="14"/>
+    <circle cx="670" cy="26" r="15"/>
+  </g>
+  <g fill="#324d45">
+    <path d="M166 260 h45 l14 74 h-72z"/>
+    <path d="M238 244 h50 l16 92 h-82z"/>
+    <path d="M313 266 h45 l13 70 h-72z"/>
+    <path d="M739 219 h48 l14 82 h-76z"/>
+    <path d="M812 251 h48 l16 84 h-78z"/>
+  </g>
+  <g fill="#f3c08f" stroke="#8b6a4b" stroke-width="2">
+    <rect x="125" y="298" width="155" height="55" rx="7"/>
+    <rect x="293" y="300" width="130" height="50" rx="7"/>
+    <rect x="695" y="236" width="158" height="54" rx="7"/>
+    <rect x="734" y="320" width="135" height="50" rx="7"/>
+  </g>
+  <g stroke="#55c573" stroke-width="3" fill="none">
+    <path d="M165 238 v-22 h23 M165 278 v22 h23 M238 216 h23 v22 M238 300 h23 v-22"/>
+    <path d="M764 205 v-22 h23 M764 248 v22 h23 M836 183 h23 v22 M836 270 h23 v-22"/>
+  </g>
+  <circle cx="259" cy="347" r="28" fill="#58c573"/>
+  <path d="M246 347 l9 10 18 -22" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

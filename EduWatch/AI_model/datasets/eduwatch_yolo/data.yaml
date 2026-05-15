@@ -1,0 +1,4 @@
+path: .
+train: images/train
+val: images/val
+names: ["Sử dụng điện thoại", "Trao đổi bài", "Sử dụng tài liệu", "Đi muộn", "Không tập trung", "Ngủ trong giờ học", "Mất trật tự"]
